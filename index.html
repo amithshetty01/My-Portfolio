@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AMITH SHETTY — Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Editorial portfolio of Amith Shetty — BCA Student, Technology Enthusiast, and Aspiring Developer from Kundapura, Karnataka."
+    />
+    <meta name="author" content="Amith Shetty" />
+    <meta name="theme-color" content="#eae7df" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171717'/%3E%3Crect x='24' y='4' width='4' height='4' fill='%23D14D2D'/%3E%3Ctext x='5' y='22' font-family='sans-serif' font-weight='700' font-size='13' fill='%23EAE7DF'%3EAS%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Subtle Editorial Cursor (desktop fine pointers only) -->
+    <div class="editorial-cursor" id="editorial-cursor" aria-hidden="true"></div>
+
+    <!-- Minimal Editorial Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="container header-grid">
+        <a href="#home" class="wordmark" aria-label="Amith Shetty Home">
+          <span class="wordmark-main">AMITH SHETTY</span>
+          <span class="wordmark-issue" aria-hidden="true">ED.01</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-btn"
+          id="menu-btn"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation menu"
+        >
+          MENU
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a class="nav-link active" href="#home" data-section="home">HOME</a></li>
+            <li class="nav-sep" aria-hidden="true">/</li>
+            <li><a class="nav-link" href="#about" data-section="about">ABOUT</a></li>
+            <li class="nav-sep" aria-hidden="true">/</li>
+            <li><a class="nav-link" href="#work" data-section="work">WORK</a></li>
+            <li class="nav-sep" aria-hidden="true">/</li>
+            <li><a class="nav-link" href="#experience" data-section="experience">EXPERIENCE</a></li>
+            <li class="nav-sep" aria-hidden="true">/</li>
+            <li><a class="nav-link" href="#education" data-section="education">EDUCATION</a></li>
+            <li class="nav-sep" aria-hidden="true">/</li>
+            <li><a class="nav-link" href="#contact" data-section="contact">CONTACT</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Non-blocking Resume / Notice Toast -->
+    <div class="notice-region" id="notice-region" aria-live="polite" aria-atomic="true"></div>
+
+    <main id="main-content">
+      <!-- HERO SECTION -->
+      <section class="hero section" id="home">
+        <div class="container">
+          <div class="hero-top-meta">
+            <div class="learning-indicator">
+              <span class="indicator-dot" aria-hidden="true"></span>
+              <span>CURRENTLY LEARNING — SOFTWARE &amp; SECURITY FOUNDATIONS</span>
+            </div>
+            <span class="meta-coords">KUNDAPURA · KARNATAKA · IN</span>
+          </div>
+
+          <div class="hero-title-block">
+            <h1 class="hero-identity">AMITH SHETTY</h1>
+            <p class="hero-subtitle">
+              BCA STUDENT &middot; TECHNOLOGY ENTHUSIAST &middot; ASPIRING DEVELOPER
+            </p>
+          </div>
+
+          <div class="hero-spread-grid">
+            <!-- Left Column: Original AS Monogram + Swiss Geometric Print Composition -->
+            <div class="hero-art-col">
+              <div class="swiss-composition" id="swiss-composition" aria-hidden="true">
+                <svg viewBox="0 0 360 320" class="swiss-svg">
+                  <!-- Ruled registration lines -->
+                  <line x1="20" y1="20" x2="340" y2="20" stroke="#171717" stroke-width="1" />
+                  <line x1="20" y1="300" x2="340" y2="300" stroke="#171717" stroke-width="1" />
+                  <line
+                    x1="180"
+                    y1="20"
+                    x2="180"
+                    y2="300"
+                    stroke="rgba(23,23,23,0.18)"
+                    stroke-width="1"
+                  />
+                  <line
+                    x1="20"
+                    y1="160"
+                    x2="340"
+                    y2="160"
+                    stroke="rgba(23,23,23,0.18)"
+                    stroke-width="1"
+                  />
+                  <!-- Swiss offset circles and architectural planes -->
+                  <circle
+                    cx="205"
+                    cy="155"
+                    r="96"
+                    fill="none"
+                    stroke="#171717"
+                    stroke-width="1.25"
+                  />
+                  <circle cx="142" cy="186" r="54" fill="#D14D2D" />
+                  <rect
+                    x="156"
+                    y="72"
+                    width="126"
+                    height="126"
+                    fill="#EAE7DF"
+                    stroke="#171717"
+                    stroke-width="1.25"
+                  />
+                  <line x1="156" y1="198" x2="282" y2="72" stroke="#171717" stroke-width="1" />
+                  <text
+                    x="219"
+                    y="148"
+                    text-anchor="middle"
+                    font-family="Space Grotesk, sans-serif"
+                    font-weight="700"
+                    font-size="44"
+                    letter-spacing="-2"
+                    fill="#171717"
+                  >
+                    AS
+                  </text>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Right Column: Intro & Navigation Links -->
+            <div class="hero-copy-col">
+              <p class="hero-intro">
+                Exploring how software applications, interfaces, databases, and cybersecurity
+                works — turning curiosity into practical academic and personal builds.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#work" class="editorial-btn editorial-btn-solid">Explore Projects &rarr;</a>
+                <a href="#contact" class="editorial-btn editorial-btn-outline">Contact</a>
+                <button type="button" class="editorial-link-action js-resume-btn">
+                  Resume (PDF)
+                </button>
+              </div>
+
+              <div class="hero-direct-links">
+                <a
+                  href="https://github.com/amithshetty01"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="u-link"
+                >
+                  GitHub &nearr;
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/amith-shetty"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="u-link"
+                >
+                  LinkedIn &nearr;
+                </a>
+                <a
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=amithshetty0805@gmail.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="u-link"
+                >
+                  Email &nearr;
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 / ABOUT — Magazine Editorial Spread -->
+      <section class="section section-ruled" id="about">
+        <div class="container">
+          <div class="spread-grid">
+            <div class="spread-aside reveal">
+              <span class="section-num">01</span>
+              <h2 class="section-label">ABOUT</h2>
+              <dl class="aside-meta">
+                <div>
+                  <dt>DEGREE</dt>
+                  <dd>Bachelor of Computer Applications (BCA)</dd>
+                </div>
+                <div>
+                  <dt>INSTITUTION</dt>
+                  <dd>Dr. B.B. Hegde First Grade College</dd>
+                </div>
+                <div>
+                  <dt>LOCATION</dt>
+                  <dd>Kundapura, Karnataka</dd>
+                </div>
+                <div>
+                  <dt>DISCIPLINES</dt>
+                  <dd>Web · Mobile · Databases · Security</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="spread-main reveal">
+              <blockquote class="editorial-pullquote">
+                &ldquo;Learning gives creativity, creativity leads to thinking, thinking provides
+                knowledge, knowledge makes you great.&rdquo;
+              </blockquote>
+
+              <div class="editorial-columns">
+                <p>
+                  I am a Bachelor of Computer Applications (BCA) student at Dr. B.B.
+                  Hegde First Grade College Kundapura with a genuine curiosity for technology and
+                  software development.
+                </p>
+                <p>
+                  Through academic coursework and hands-on personal projects, I have explored web
+                  technologies, mobile application development, databases, programming logic, and
+                  cybersecurity fundamentals. My focus stays grounded in sharpening core technical
+                  foundations and building clean, purposeful software.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 / TECHNICAL FOUNDATIONS — Creative Typographic Specimen -->
+      <section class="section section-ruled" id="foundations">
+        <div class="container">
+          <div class="section-header-split reveal">
+            <div>
+              <span class="mono-index">02 // TECHNICAL FOUNDATIONS</span>
+              <h2 class="display-title">FOUNDATIONAL STACK</h2>
+            </div>
+            <p class="specimen-disclaimer">
+              All listed skills represent foundation-level knowledge and practical learning
+              experience — no inflated proficiency bars or scores.
+            </p>
+          </div>
+
+          <div class="specimen-table reveal" id="specimen-table">
+            <div class="specimen-row" data-category="Web Development">
+              <div class="spec-cat">01 / WEB</div>
+              <div class="spec-items">
+                <button
+                  type="button"
+                  class="spec-token is-active"
+                  data-note="HTML — Semantic structure and accessible document foundations (Foundation level)."
+                >
+                  HTML
+                </button>
+                <span class="spec-slash" aria-hidden="true">/</span>
+                <button
+                  type="button"
+                  class="spec-token"
+                  data-note="CSS — Responsive layouts, typography, grids, and visual styling (Foundation level)."
+                >
+                  CSS
+                </button>
+                <span class="spec-slash" aria-hidden="true">/</span>
+                <button
+                  type="button"
+                  class="spec-token"
+                  data-note="JavaScript — Client-side interactivity, DOM updates, and form validation (Foundation level)."
+                >
+                  JavaScript
+                </button>
+              </div>
+              <div class="spec-level">FOUNDATION</div>
+            </div>
+
+            <div class="specimen-row" data-category="Mobile Development">
+              <div class="spec-cat">02 / MOBILE</div>
+              <div class="spec-items">
+                <button
+                  type="button"
+                  class="spec-token"
+                  data-note="React Native — Foundational exploration of cross-platform mobile interfaces (Foundation level)."
+                >
+                  React Native
+                </button>
+              </div>
+              <div class="spec-level">FOUNDATION</div>
+            </div>
+
+            <div class="specimen-row" data-category="Database & Backend">
+              <div class="spec-cat">03 / DATA &amp; AUTH</div>
+              <div class="spec-items">
+                <button
+                  type="button"
+                  class="spec-token"
+                  data-note="Firebase Authentication — Basic user sign-in and authentication flows (Foundation level)."
+                >
+                  Firebase Authentication
+                </button>
+                <span class="spec-slash" aria-hidden="true">/</span>
+                <button
+                  type="button"
+                  class="spec-token"
+                  data-note="SQL — Relational database tables, queries, and schema fundamentals (Foundation level)."
+                >
+                  SQL
+                </button>
+              </div>
+              <div class="spec-level">FOUNDATION</div>
+            </div>
+
+            <div class="specimen-row" data-category="Programming">
+              <div class="spec-cat">04 / PROGRAMMING</div>
+              <div class="spec-items">
+                <button
+                  type="button"
+                  class="spec-token"
+                  data-note="Python — Core programming constructs, problem-solving, and scripting (Foundation level)."
+                >
+                  Python
+                </button>
+                <span class="spec-slash" aria-hidden="true">/</span>
+                <button
+                  type="button"
+                  class="spec-token"
+                  data-note="C — Procedural programming basics, control structures, and memory concepts (Foundation level)."
+                >
+                  C
+                </button>
+                <span class="spec-slash" aria-hidden="true">/</span>
+                <button
+                  type="button"
+                  class="spec-token"
+                  data-note="C# — Object-oriented programming fundamentals and .NET syntax basics (Foundation level)."
+                >
+                  C#
+                </button>
+                <span class="spec-slash" aria-hidden="true">/</span>
+                <button
+                  type="button"
+                  class="spec-token"
+                  data-note="PHP — Server-side web scripting fundamentals and form handling concepts (Foundation level)."
+                >
+                  PHP
+                </button>
+                <span class="spec-slash" aria-hidden="true">/</span>
+                <button
+                  type="button"
+                  class="spec-token"
+                  data-note="R — Foundational statistical computing and data handling concepts (Foundation level)."
+                >
+                  R
+                </button>
+              </div>
+              <div class="spec-level">FOUNDATION</div>
+            </div>
+
+            <div class="specimen-row" data-category="Developer Tools">
+              <div class="spec-cat">05 / TOOLS</div>
+              <div class="spec-items">
+                <button
+                  type="button"
+                  class="spec-token"
+                  data-note="Git — Basic version tracking, commits, and repository workflow (Foundation level)."
+                >
+                  Git
+                </button>
+                <span class="spec-slash" aria-hidden="true">/</span>
+                <button
+                  type="button"
+                  class="spec-token"
+                  data-note="Visual Studio Code — Everyday editor for building and testing code (Foundation level)."
+                >
+                  Visual Studio Code
+                </button>
+              </div>
+              <div class="spec-level">TOOLING</div>
+            </div>
+          </div>
+
+          <div class="specimen-readout reveal" id="specimen-readout" aria-live="polite">
+            <span class="readout-tag">NOTE //</span>
+            <span id="specimen-note-text">
+              HTML — Semantic structure and accessible document foundations (Foundation level).
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 / SELECTED WORK — Varied Editorial Proportions (Visual Centerpiece) -->
+      <section class="section section-ruled" id="work">
+        <div class="container">
+          <div class="section-header-split reveal">
+            <div>
+              <span class="mono-index">03 // SELECTED WORK</span>
+              <h2 class="display-title">PROJECTS &amp; BUILDS</h2>
+            </div>
+            <p class="specimen-disclaimer">
+              Editorial index of student and personal builds. Inspect any piece for details; live
+              URLs and repositories stay configurable in <code>script.js</code>.
+            </p>
+          </div>
+
+          <!-- Editorial Non-Uniform Showcase Populated via script.js -->
+          <div class="work-editorial-flow" id="work-showcase"></div>
+        </div>
+      </section>
+
+      <!-- 04 / EXPERIENCE -->
+      <section class="section section-ruled" id="experience">
+        <div class="container">
+          <div class="section-header-split reveal">
+            <div>
+              <span class="mono-index">04 // EXPERIENCE</span>
+              <h2 class="display-title">EXPERIENCE</h2>
+            </div>
+          </div>
+
+          <div class="journey-ledger reveal">
+            <!-- Internship Experience Row rendered cleanly via script.js -->
+            <div id="experience-slot"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 / EDUCATION -->
+      <section class="section section-ruled" id="education">
+        <div class="container">
+          <div class="section-header-split reveal">
+            <div>
+              <span class="mono-index">05 // EDUCATION</span>
+              <h2 class="display-title">EDUCATION</h2>
+            </div>
+          </div>
+
+          <div class="journey-ledger reveal">
+            <!-- BCA Row -->
+            <article class="ledger-row">
+              <div class="ledger-type">EDUCATION</div>
+              <div class="ledger-content">
+                <h3>Bachelor of Computer Applications (BCA)</h3>
+                <p class="ledger-org">Dr. B.B. Hegde First Grade College Kundapura</p>
+              </div>
+              <div class="ledger-tag">DEGREE</div>
+            </article>
+
+            <!-- PUC Row -->
+            <article class="ledger-row">
+              <div class="ledger-type">EDUCATION</div>
+              <div class="ledger-content">
+                <h3>PUC</h3>
+                <p class="ledger-org">Govt. PU College Kundapura</p>
+              </div>
+              <div class="ledger-tag">PRE-UNIVERSITY</div>
+            </article>
+
+            <!-- SSLC Row -->
+            <article class="ledger-row">
+              <div class="ledger-type">EDUCATION</div>
+              <div class="ledger-content">
+                <h3>SSLC</h3>
+                <p class="ledger-org">Morarji Desai Residential School Arooru, Brahmavara</p>
+              </div>
+              <div class="ledger-tag">SCHOOLING</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 / CERTIFICATIONS -->
+      <section class="section section-ruled" id="certifications">
+        <div class="container">
+          <div class="section-header-split reveal">
+            <div>
+              <span class="mono-index">06 // CREDENTIALS</span>
+              <h2 class="display-title">CERTIFICATIONS</h2>
+            </div>
+          </div>
+
+          <div class="journey-ledger reveal">
+            <!-- Certification Row -->
+            <article class="ledger-row">
+              <div class="ledger-type">CERTIFICATION</div>
+              <div class="ledger-content">
+                <h3>Cyber Security Fundamentals</h3>
+                <p class="ledger-org">MSDC Manipal</p>
+              </div>
+              <div class="ledger-tag accent">VERIFIED</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 / CONTACT — Memorable Oversized Finale -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="contact-headline-wrap reveal">
+            <span class="mono-index">07 // CONTACT</span>
+            <h2 class="contact-giant">
+              HAVE SOMETHING<br />
+              IN MIND<span class="giant-punct">?</span>
+            </h2>
+          </div>
+
+          <div class="contact-split reveal">
+            <div class="contact-left">
+              <p class="contact-lead">
+                Open to entry-level developer roles, internships, and meaningful project
+                collaborations.
+              </p>
+
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=amithshetty0805@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="giant-email-link"
+              >
+                amithshetty0805@gmail.com
+              </a>
+
+              <div class="contact-directory">
+                <a
+                  href="https://github.com/amithshetty01"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="dir-row"
+                >
+                  <span>GITHUB</span>
+                  <span>https://github.com/amithshetty01 &nearr;</span>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/amith-shetty"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="dir-row"
+                >
+                  <span>LINKEDIN</span>
+                  <span>https://www.linkedin.com/in/amith-shetty &nearr;</span>
+                </a>
+              </div>
+            </div>
+
+            <form class="editorial-form" id="contact-form" novalidate>
+              <div class="form-split">
+                <div class="e-field">
+                  <label for="contact-name">NAME</label>
+                  <input
+                    id="contact-name"
+                    name="name"
+                    type="text"
+                    placeholder="Your name"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="e-err" id="err-name" role="alert"></span>
+                </div>
+
+                <div class="e-field">
+                  <label for="contact-email">EMAIL</label>
+                  <input
+                    id="contact-email"
+                    name="email"
+                    type="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="e-err" id="err-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="e-field">
+                <label for="contact-subject">SUBJECT</label>
+                <input
+                  id="contact-subject"
+                  name="subject"
+                  type="text"
+                  placeholder="Opportunity, collaboration, or inquiry"
+                  required
+                />
+                <span class="e-err" id="err-subject" role="alert"></span>
+              </div>
+
+              <div class="e-field">
+                <label for="contact-message">MESSAGE</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your note here..."
+                  required
+                ></textarea>
+                <span class="e-err" id="err-message" role="alert"></span>
+              </div>
+
+              <div class="form-action-row">
+                <button type="submit" class="editorial-btn editorial-btn-solid" id="contact-submit">
+                  Send Message &rarr;
+                </button>
+              </div>
+
+              <div class="form-status" id="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Project Detail Editorial Overlay -->
+    <div
+      class="work-overlay"
+      id="work-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="overlay-title"
+      hidden
+    >
+      <div class="overlay-scrim" id="overlay-scrim"></div>
+      <div class="overlay-sheet">
+        <div class="overlay-top">
+          <span id="overlay-num">PROJECT 01</span>
+          <button
+            type="button"
+            class="overlay-close"
+            id="overlay-close"
+            aria-label="Close project details"
+          >
+            CLOSE [&times;]
+          </button>
+        </div>
+        <div class="overlay-body">
+          <h3 id="overlay-title"></h3>
+          <p id="overlay-desc"></p>
+          <div id="overlay-art-mount"></div>
+          <div id="overlay-meta-mount"></div>
+          <div id="overlay-actions-mount"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Publication Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-colophon">
+          <span class="wordmark-main">AMITH SHETTY</span>
+          <span class="footer-note">BCA Student · Kundapura, Karnataka</span>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer links">
+          <a href="https://github.com/amithshetty01" target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+          <span aria-hidden="true">/</span>
+          <a
+            href="https://www.linkedin.com/in/amith-shetty"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+          <span aria-hidden="true">/</span>
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=amithshetty0805@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Email
+          </a>
+        </nav>
+
+        <div class="footer-right">
+          <span class="copyright">&copy; <span id="copyright-year"></span> Amith Shetty</span>
+          <button type="button" class="back-top-link" id="back-to-top">Top &uarr;</button>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
